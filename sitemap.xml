@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://www.foundationsofeuropeanpolitics.com/js_webpage/sitemap.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://www.jonslapin.com/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
-<loc>https://www.foundationsofeuropeanpolitics.com/js_webpage/</loc>
+<loc>https://www.jonslapin.com/</loc>
 </url>
 <url>
-<loc>https://www.foundationsofeuropeanpolitics.com/js_webpage/welcome/bio-and-cv/</loc>
+<loc>https://www.jonslapin.com/welcome/bio-and-cv/</loc>
 </url>
 <url>
-<loc>https://www.foundationsofeuropeanpolitics.com/js_webpage/welcome/contact/</loc>
+<loc>https://www.jonslapin.com/welcome/contact/</loc>
 </url>
 <url>
-<loc>https://www.foundationsofeuropeanpolitics.com/js_webpage/welcome/teaching/</loc>
+<loc>https://www.jonslapin.com/welcome/teaching/</loc>
 </url>
 <url>
-<loc>https://www.foundationsofeuropeanpolitics.com/js_webpage/welcome/team/</loc>
+<loc>https://www.jonslapin.com/welcome/team/</loc>
 </url>
 </urlset>
