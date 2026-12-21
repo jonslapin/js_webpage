@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://www.foundationsofeuropeanpolitics.com/gh-publii/sitemap.xml
+Sitemap: https://www.foundationsofeuropeanpolitics.com/js_webpage/sitemap.xml
